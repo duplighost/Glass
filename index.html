@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<meta name="theme-color" content="#05060a" />
+<title>SHARD — The Bell Spine</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-wrap">
+    <canvas id="game"></canvas>
+
+    <!-- HUD overlay -->
+    <div id="hud">
+      <div id="hud-left">
+        <div id="layers"></div>
+        <div id="rite-list"></div>
+      </div>
+      <div id="hud-right">
+        <div id="rank">D</div>
+        <div id="combo">x0</div>
+        <div id="heat-bar"><div id="heat-fill"></div></div>
+        <div id="score">0</div>
+        <div id="height">0 m</div>
+      </div>
+    </div>
+
+    <!-- Charge ring is drawn on canvas; tutorial hints here -->
+    <div id="hint"></div>
+
+    <!-- Title / menu -->
+    <div id="overlay" class="screen">
+      <div class="panel">
+        <h1>SHARD</h1>
+        <h2>The Bell Spine</h2>
+        <p class="tag">You are a living shard of stained glass, ricocheting through a collapsing cathedral-city. You do not walk. You sling, slice, and shatter. Chain kills before you touch the ground.</p>
+        <div class="controls">
+          <div class="col">
+            <h3>Desktop</h3>
+            <ul>
+              <li><b>Hold Left-Click</b> — tether to nearest anchor in aim direction, charge tension</li>
+              <li><b>Release</b> — sling</li>
+              <li><b>Right-Click / Space</b> — dash slash (reflects laser)</li>
+              <li><b>Shift</b> — hard brake / slow aim</li>
+              <li><b>WASD</b> — subtle air lean</li>
+              <li><b>R</b> — restart</li>
+            </ul>
+          </div>
+          <div class="col">
+            <h3>Mobile</h3>
+            <ul>
+              <li><b>Left thumb drag</b> — aim tether, release to launch</li>
+              <li><b>Right thumb tap</b> — dash slash</li>
+              <li><b>Right thumb hold</b> — brake / slow aim</li>
+            </ul>
+          </div>
+        </div>
+        <button id="start-btn">BEGIN THE CLIMB</button>
+        <p class="fine">Reach the top of the Bell Spine with any glass remaining. Stay cracked if you dare — cracked-you is a monster.</p>
+      </div>
+    </div>
+
+    <!-- Rite selection -->
+    <div id="rite-screen" class="screen hidden">
+      <div class="panel">
+        <h2>CHOOSE A GLASS RITE</h2>
+        <p class="tag">The spire offers its blessing. Take one.</p>
+        <div id="rite-cards"></div>
+      </div>
+    </div>
+
+    <!-- End screen -->
+    <div id="end-screen" class="screen hidden">
+      <div class="panel">
+        <h1 id="end-title">SHATTERED</h1>
+        <p id="end-sub" class="tag"></p>
+        <div id="end-stats"></div>
+        <button id="restart-btn">CLIMB AGAIN</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
